@@ -1,0 +1,12 @@
+Flask==3.0.3
+flask-cors==4.0.1
+Pillow==10.4.0
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+librosa==0.10.2.post1
+soundfile==0.12.1
+gunicorn==22.0.0
+# Optional: web3, torch, tensorflow, etc. Add if you integrate real models / chain.
+# web3==6.20.1
+# torch==2.3.1
+# tensorflow==2.15.0
